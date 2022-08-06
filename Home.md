@@ -14,7 +14,7 @@ The purpose of this app is to create schedules for 2 weeks based on each employe
 - Employers could set their preferred employees which app will prioritize it and assign more hours toward them first
 - Employers could set the number of people in the front or back of the house
 
-* [MVP List]
+* [MVP List] https://github.com/cyss0317/schedule_app/wiki/MVP-List/_edit
 
 * [Schema]
 
