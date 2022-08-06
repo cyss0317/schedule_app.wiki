@@ -16,7 +16,7 @@ The purpose of this app is to create schedules for 2 weeks based on each employe
 
 * [MVP List](https://github.com/cyss0317/schedule_app/wiki/MVP-List/_edit)
 
-* [Schema]
+* [Schema](https://github.com/cyss0317/schedule_app/wiki/Schema)
 
 * [Sample Slate]
 
