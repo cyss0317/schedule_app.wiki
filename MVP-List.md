@@ -1,11 +1,3 @@
-Employees perspective
-Employees could set their preference days
-Employees could request days off ( Restriction should be added )
-Employers perspective
-Employers could set the maximum work hours for each employee as they want
-Employers could accept or deny the employees' requested days off
-Employers could set their preferred employees which app will prioritize it and assign more hours toward them first
-Employers could set the number of people in the front or back of the house
 
 ### 1. User Authentication
   * User sign up, sign in, sign out, change password, google-Oauth
